@@ -1,0 +1,393 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: hash-o-matic\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"PO-Revision-Date: 2026-12-15 08:18+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: hashhelper.cpp:66
+#, kde-format
+msgctxt "@label"
+msgid ""
+"This file has been signed VS-NfD compliant using the key <a href=\"%1\">%2</"
+"a>."
+msgstr ""
+"Uşbu fayl <a href=\"%1\">%2</a> kaliti yordamida VS-NfD talablariga muvofiq "
+"imzolangan."
+
+#: hashhelper.cpp:71
+#, kde-format
+msgctxt "@label"
+msgid "This file has been signed using the key <a href=\"%1\">%2</a>."
+msgstr "Uşbu fayl <a href=\"%1\">%2</a> kaliti yordamida imzolangan."
+
+#: hashhelper.cpp:74
+#, kde-format
+msgctxt "@label"
+msgid "The key details are not available."
+msgstr "Kalit tafsilotlari mavjud emas."
+
+#: hashhelper.cpp:77
+#, kde-format
+msgctxt "@label"
+msgid "This file has been signed VS-NfD compliant by %1."
+msgstr "Uşbu fayl %1 tomonidan VS-NfD talablariga muvofiq imzolangan."
+
+#: hashhelper.cpp:79
+#, kde-format
+msgctxt "@label"
+msgid "This file has been signed by %1."
+msgstr "Uşbu fayl %1 tomonidan imzolangan."
+
+#: hashhelper.cpp:82
+#, kde-format
+msgctxt "@label"
+msgid "The <a href=\"%1\">key</a> was revoked."
+msgstr "<a href=\"%1\">Kalit</a> bekor qilingan."
+
+#: hashhelper.cpp:85
+#, kde-format
+msgctxt "@label"
+msgid "The <a href=\"%1\">key</a> was expired."
+msgstr "<a href=\"%1\">Kalit</a> muddati tugagan."
+
+#: hashhelper.cpp:89
+#, kde-format
+msgctxt "@label"
+msgid ""
+"The signature is valid, but the <a href=\"%1\">key</a>'s validity is unknown."
+msgstr "Imzo yaroqli, ammo <a href=\"%1\">kalit</a>ning haqiqiyligi nomaʼlum."
+
+#: hashhelper.cpp:91
+#, kde-format
+msgctxt "@label"
+msgid ""
+"The signature is valid and the <a href=\"%1\">key</a> is marginally trusted."
+msgstr "Imzo yaroqli va <a href=\"%1\">kalit</a> qisman işonçli."
+
+#: hashhelper.cpp:93
+#, kde-format
+msgctxt "@label"
+msgid "The signature is valid and the <a href=\"%1\">key</a> is fully trusted."
+msgstr "Imzo yaroqli va <a href=\"%1\">kalit</a> töliq işonçli."
+
+#: hashhelper.cpp:95
+#, kde-format
+msgctxt "@label"
+msgid ""
+"The signature is valid and the <a href=\"%1\">key</a> is ultimately trusted."
+msgstr "Imzo yaroqli va <a href=\"%1\">kalit</a> mutlaqo işonçli."
+
+#: hashhelper.cpp:97
+#, kde-format
+msgctxt "@label"
+msgid "The signature is valid, but the <a href=\"%1\">key</a> is untrusted."
+msgstr "Imzo yaroqli, ammo <a href=\"%1\">kalit</a> işonçsiz."
+
+#: hashhelper.cpp:101
+#, kde-format
+msgctxt "@label"
+msgid "The signature is invalid."
+msgstr "Imzo yaroqsiz."
+
+#: hashhelper.cpp:159
+#, kde-format
+msgctxt "list separator"
+msgid ", "
+msgstr ", "
+
+#: hashhelper.cpp:196
+#, kde-format
+msgid "Hash-o-matic doesn't support directories."
+msgstr "Hash-o-matic jildlarni qöllab-quvvatlamaydi."
+
+#: hashhelper.cpp:268
+#, kde-format
+msgid "The file doesn't exist or is not readable."
+msgstr "Fayl mavjud emas yoki öqib bölmaydi."
+
+#: main.cpp:96
+#, kde-format
+msgctxt "@title"
+msgid "Hash-o-matic"
+msgstr "Hash-o-matic"
+
+#: main.cpp:99
+#, kde-format
+msgid "Check hashes for your files"
+msgstr "Fayllaringiz xeşlarini tekşiring"
+
+#: main.cpp:103
+#, kde-format
+msgid "© 2021-2024 KDE Community"
+msgstr "© 2021–2024 KDE hamjamiyati"
+
+#: main.cpp:104
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:104
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:109
+#, kde-format
+msgid "Generate hashes for file"
+msgstr "Fayl uçun xeşlar yaratiş"
+
+#: main.cpp:110
+#, kde-format
+msgid "Local file url"
+msgstr "Mahalliy fayl manzili"
+
+#: qml/ComparePage.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Compare files"
+msgstr "Fayllarni taqqoslaş"
+
+#: qml/ComparePage.qml:30
+#, kde-format
+msgctxt "@title"
+msgid "Compare Two Files"
+msgstr "Ikkita faylni taqqoslaş"
+
+#: qml/ComparePage.qml:43
+#, kde-format
+msgctxt "@title:group"
+msgid "File 1"
+msgstr "1-fayl"
+
+#: qml/ComparePage.qml:49 qml/ComparePage.qml:63 qml/GeneratePage.qml:46
+#: qml/VerifyPage.qml:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Select file"
+msgstr "Faylni tanlaş"
+
+#: qml/ComparePage.qml:57
+#, kde-format
+msgctxt "@title:group"
+msgid "File 2"
+msgstr "2-fayl"
+
+#: qml/ComparePage.qml:90
+#, kde-format
+msgid "They match!"
+msgstr "Ular mos keladi!"
+
+#: qml/ComparePage.qml:90
+#, kde-format
+msgid "They don't match!"
+msgstr "Ular mos kelmaydi!"
+
+#: qml/ComparePage.qml:138 qml/ComparePage.qml:151
+#, kde-format
+msgid "Drag file here to compare it"
+msgstr "Taqqoslaş uçun faylni şu yerga sudrab keling"
+
+#: qml/GeneratePage.qml:19
+#, kde-format
+msgctxt "@title"
+msgid "Generate Hash"
+msgstr "Xeş yaratiş"
+
+#: qml/GeneratePage.qml:31
+#, kde-format
+msgid "Display Checksums"
+msgstr "Nazorat summalarini körsatiş"
+
+#: qml/GeneratePage.qml:55
+#, kde-format
+msgctxt "@title:group"
+msgid "Hashes"
+msgstr "Xeşlar"
+
+#: qml/GeneratePage.qml:63
+#, kde-format
+msgctxt "Hashing algorithm"
+msgid "MD5:"
+msgstr "MD5:"
+
+#: qml/GeneratePage.qml:66 qml/GeneratePage.qml:81 qml/GeneratePage.qml:96
+#, kde-format
+msgid "Copy hash"
+msgstr "Xeşni nusxalaş"
+
+#: qml/GeneratePage.qml:70 qml/GeneratePage.qml:85 qml/GeneratePage.qml:100
+#, kde-format
+msgid "Hash copied into the clipboard"
+msgstr "Xeş almaşiş buferiga nusxalandi"
+
+#: qml/GeneratePage.qml:78
+#, kde-format
+msgctxt "Hashing algorithm"
+msgid "SHA1:"
+msgstr "SHA1:"
+
+#: qml/GeneratePage.qml:93
+#, kde-format
+msgctxt "Hashing algorithm"
+msgid "SHA256:"
+msgstr "SHA256:"
+
+#: qml/GeneratePage.qml:128
+#, kde-format
+msgid "Drag items here to share them"
+msgstr "Ulaşiş uçun elementlarni şu yerga sudrab keling"
+
+#: qml/GlobalMenu.qml:14
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "File"
+msgstr "Fayl"
+
+#: qml/GlobalMenu.qml:18
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open…"
+msgstr "Oçiş…"
+
+#: qml/GlobalMenu.qml:25
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "About Hash-o-matic"
+msgstr "Hash-o-matic haqida"
+
+#: qml/GlobalMenu.qml:30
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: qml/GlobalMenu.qml:38
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "View"
+msgstr "Köriniş"
+
+#: qml/GlobalMenu.qml:41 qml/Main.qml:70
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Generate"
+msgstr "Yaratiş"
+
+#: qml/GlobalMenu.qml:46
+#, kde-format
+msgid "Compare"
+msgstr "Taqqoslaş"
+
+#: qml/GlobalMenu.qml:51
+#, kde-format
+msgid "Verify"
+msgstr "Tekşiriş"
+
+#: qml/Main.qml:54
+#, kde-format
+msgid "About"
+msgstr "Haqida"
+
+#: qml/Main.qml:59
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "About KDE"
+msgstr "KDE haqida"
+
+#: qml/Main.qml:78
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Compare"
+msgstr "Taqqoslaş"
+
+#: qml/Main.qml:86
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Verify"
+msgstr "Tekşiriş"
+
+#: qml/VerifyPage.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Verify Hash"
+msgstr "Xeşni tekşiriş"
+
+#: qml/VerifyPage.qml:30
+#, kde-format
+msgid "Verify checksums and signatures"
+msgstr "Nazorat summalari va imzolarni tekşiriş"
+
+#: qml/VerifyPage.qml:30
+#, kde-format
+msgid "Verify checksums"
+msgstr "Nazorat summalarini tekşiriş"
+
+#: qml/VerifyPage.qml:44
+#, kde-format
+msgctxt "@title:group"
+msgid "File"
+msgstr "Fayl"
+
+#: qml/VerifyPage.qml:58
+#, kde-format
+msgctxt "@title:group"
+msgid "Checksum Verification"
+msgstr "Nazorat summasini tekşiriş"
+
+#: qml/VerifyPage.qml:65
+#, kde-format
+msgctxt "@label"
+msgid "Checksum"
+msgstr "Nazorat summasi"
+
+#: qml/VerifyPage.qml:89
+#, kde-format
+msgid "Checksum match with the file!"
+msgstr "Nazorat summasi faylga mos keladi!"
+
+#: qml/VerifyPage.qml:89
+#, kde-format
+msgid "Checksum doesn't match with the file!"
+msgstr "Nazorat summasi faylga mos kelmaydi!"
+
+#: qml/VerifyPage.qml:95
+#, kde-format
+msgctxt "@title:group"
+msgid "Signature Verification"
+msgstr "Imzoni tekşiriş"
+
+#: qml/VerifyPage.qml:102
+#, kde-format
+msgctxt "@action:button"
+msgid "Select signature file"
+msgstr "Imzo faylini tanlaş"
+
+#: qml/VerifyPage.qml:169
+#, kde-format
+msgid "Drag items here to verify them"
+msgstr "Tekşiriş uçun elementlarni şu yerga sudrab keling"
