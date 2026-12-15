@@ -37,6 +37,7 @@
   <name xml:lang="sv">Hash-o-matic</name>
   <name xml:lang="tr">Haşmatik</name>
   <name xml:lang="uk">Hash-o-matic</name>
+  <name xml:lang="uz">Hash-o-matic</name>
   <name xml:lang="zh-CN">哈希值</name>
   <name xml:lang="zh-TW">Hash-o-matic</name>
   <summary>Check hashes for your files</summary>
@@ -71,6 +72,7 @@
   <summary xml:lang="tr">Dosya Sağlamalarını Denetle</summary>
   <summary xml:lang="ug">ھۆججەتنىڭ مۇكەممەللىك كودىنى تەكشۈرىدۇ</summary>
   <summary xml:lang="uk">Перевірка хеш-сум ваших файлів</summary>
+  <summary xml:lang="uz">Fayllaringiz xeşlarini tekşiring</summary>
   <summary xml:lang="zh-CN">检查文件哈希值</summary>
   <summary xml:lang="zh-TW">檢查您的檔案的雜湊值</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -122,6 +124,7 @@
     <p xml:lang="sv">Att verifiera att en fil du laddat ner eller tagit emot faktiskt är den du förväntade dig är ofta förbisett eller för tidskrävande att utföra. Samtidigt har det blivit väldigt enkelt att få tag på en fil som har manipulerats, på grund av den massiva ökningen av skadliga webbsidor och andra aktörer.</p>
     <p xml:lang="tr">İndirdiğiniz veya aldığınız bir dosyanın aslında beklediğiniz dosya olduğunu doğrulama gerekliliği genellikle gözden kaçar veya bunu yapmak çok zaman alır. Aynı zamanda, kötü amaçlı web sayfalarının ve diğer aktörlerin kitlesel artışı nedeniyle, üzerinde oynanmış bir dosyaya ulaşmak çok kolay hale geldi.</p>
     <p xml:lang="uk">Перевіркою того, чи є ідентичним файл, який ви отримали інтернетом або поштою, часто нехтують або ця перевірка є надто марудною справою. Втім, зараз дуже легко отримати файл, до якого здійснено зловмисне втручання, через поширення створених шахраями сторінок в інтернеті та в інші способи.</p>
+    <p xml:lang="uz">Yuklab olingan yoki qabul qilingan fayl haqiqatan ham siz kutgan fayl ekanini tekşiriş köpinça eʼtibordan çetda qoladi yoki köp vaqt oladi. Şu bilan birga, zararli veb-sahifalar va boşqa xavflar köpaygani sababli özgartirilgan faylga duç keliş juda osonlaşib qoldi.</p>
     <p xml:lang="zh-CN">验证你下载或接收的文件是否确实是你预期的文件的环节常常被忽视，或者做起来太过耗时。与此同时，由于恶意网页及其他不良因素大量增多，获取到被篡改的文件变得极为容易。 </p>
     <p xml:lang="zh-TW">檢查您下載或收到的檔案是否是您所預期的檔案是一件常被忘記或太花時間的動作。然而，由於惡意網站和其他有惡意的行為者的盛行，收到被竄改的檔案機率大增，而檢查檔案完整性變得額外重要。</p>
     <p>
@@ -158,6 +161,7 @@
     <p xml:lang="sv">Det här verktyget har målet att lösa det. Hash-o-matic levereras med ett enkelt och rent användargränssnitt, så att alla, från alla åldrar och erfarenhetsgrupper, kan generera, jämföra och verifiera MD5-, SHA-256- och SHA-1 kondensat.</p>
     <p xml:lang="tr">Bu araç bunu çözmeyi amaçlamaktadır. Haşmatik, yalın ve temiz bir kullanıcı arayüzü ile, her yaş ve deneyim grubundan herkesin MD5, SHA-256 ve SHA-1 sağlamalarını oluşturmasına, karşılaştırmasına ve doğrulamasına olanak tanır.</p>
     <p xml:lang="uk">Цю програму призначено для усування проблеми ідентичності. Hash-o-matic має простий і незахаращений інтерфейс, за допомогою якого будь-хто, з будь-яким рівнем досвіду, будь-якого віку, зможе створити і перевірити хеш-суми MD5, SHA-256 і SHA-1.</p>
+    <p xml:lang="uz">Uşbu vosita aynan şu muammoni hal qilişga qaratilgan. Hash-o-matic sodda va tuşunarli interfeysga ega bölib, istalgan yoşdagi va tajriba darajasidagi foydalanuvçiga MD5, SHA-256 hamda SHA-1 xeşlarini yaratiş, taqqoslaş va tekşiriş imkonini beradi.</p>
     <p xml:lang="zh-CN">该工具旨在解决这一问题。Hash-o-matic 拥有简洁明了的用户界面，无论年龄大小、经验多寡，任何人都能借此生成、比较和验证 MD5、SHA-256 以及 SHA-1 哈希值。 </p>
     <p xml:lang="zh-TW">這個工具嘗試要解決這個問題。Hash-o-matic 利用簡潔的介面讓任何人不論年齡或經驗都能產生、比對並驗證 MD5、SHA-256 或 ShA-1 雜湊值。</p>
     <p>
@@ -192,6 +196,7 @@
     <p xml:lang="sv">Hash-o-Matic stöder verifiering av en fil med hjälp av en PGP-signatur.</p>
     <p xml:lang="tr">Haşmatik, ayrıca bir dosyanın PGP imzası yardımıyla doğrulanmasını da destekler.</p>
     <p xml:lang="uk">Крім того, у Hash-o-Matic передбачено можливість перевірки файла за допомогою підпису PGP.</p>
+    <p xml:lang="uz">Hash-o-Matic şuningdek PGP imzosi yordamida faylni tekşirişni ham qöllab-quvvatlaydi.</p>
     <p xml:lang="zh-CN">Hash-o-Matic 也支持在 PGP 签名的帮助下验证文件。</p>
     <p xml:lang="zh-TW">Hash-o-Matic 也支援利用 PGP 簽章驗證檔案。</p>
   </description>
@@ -228,6 +233,7 @@
       <caption xml:lang="sv">Generera checksummor</caption>
       <caption xml:lang="tr">Sağlama toplamları oluştur</caption>
       <caption xml:lang="uk">Створення контрольних сум</caption>
+      <caption xml:lang="uz">Nazorat summalarini yaratiş</caption>
       <caption xml:lang="zh-CN">生成校验和</caption>
       <caption xml:lang="zh-TW">產生總和檢查碼</caption>
     </screenshot>
@@ -264,6 +270,7 @@
       <caption xml:lang="sv">Jämför två filer</caption>
       <caption xml:lang="tr">İki dosyayı karşılaştır</caption>
       <caption xml:lang="uk">Порівняння двох файлів</caption>
+      <caption xml:lang="uz">Ikkita faylni taqqoslaş</caption>
       <caption xml:lang="zh-CN">比较两个文件</caption>
       <caption xml:lang="zh-TW">比對兩個檔案</caption>
     </screenshot>
@@ -299,6 +306,7 @@
       <caption xml:lang="sv">Verifiera en fils giltighet</caption>
       <caption xml:lang="tr">Dosyanın geçerliliğini doğrula</caption>
       <caption xml:lang="uk">Перевірка ідентичності файла</caption>
+      <caption xml:lang="uz">Faylning haqiqiyligini tekşiriş</caption>
       <caption xml:lang="zh-CN">验证文件的有效性</caption>
       <caption xml:lang="zh-TW">檢查檔案是否有效</caption>
     </screenshot>
@@ -342,6 +350,7 @@
         <p xml:lang="sv">Den nya utgåvan av Hash-o-matic innehåller uppdaterade översättningar och några små visuella ändringar.</p>
         <p xml:lang="tr">Haşmatik’in bu yeni sürümü, güncellenmiş çeviriler ve bazı küçük görsel değişiklikler içeriyor.</p>
         <p xml:lang="uk">У цьому новому випуску Hash-o-Matic ви знайдете оновлені переклади та деякі незначні візуальні зміни.</p>
+        <p xml:lang="uz">Hash-o-Matic’ning uşbu yangi relizi yangilangan tarjimalar va ayrim kiçik vizual özgarişlarni taqdim etadi.</p>
         <p xml:lang="zh-TW">這個 Hash-o-Matic 新版本包含翻譯更新和一些視覺上的微調。</p>
       </description>
     </release>
@@ -371,6 +380,7 @@
         <p xml:lang="sv">Originalutgåva av Hash-o-matic som innehåller ett kondensatgenereringsläge, ett filjämförelseläge och ett verifieringsläge.</p>
         <p xml:lang="tr">Haşmatik’in ilk sürümü, bir sağlama oluşturma kipi, dosya karşılaştırma kipi ve doğrulama kipi içermektedir.</p>
         <p xml:lang="uk">У початковому випуску Hash-o-Matic передбачено режим породження хешів, режим порівняння файлів та режим перевірки.</p>
+        <p xml:lang="uz">Xeş yaratiş rejimi, fayllarni taqqoslaş rejimi va tekşiriş rejimini öz içiga olgan Hash-o-Matic’ning dastlabki relizi.</p>
         <p xml:lang="zh-TW">Hash-o-Matic 的最初版本，包含雜湊值產生模式、檔案比對模式與檢查模式。</p>
       </description>
     </release>
