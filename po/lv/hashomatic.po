@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the hash-o-matic package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: hash-o-matic\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2026-11-11 12:32+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -54,7 +55,7 @@ msgstr "Informācija par atslēgu nav pieejama."
 #, kde-format
 msgctxt "@label"
 msgid "This file has been signed VS-NfD compliant by %1."
-msgstr "Šo datni kā „VS-NfD“ saderīgu parakstīja ar %1."
+msgstr "Šo datni kā „VS-NfD“ saderīgu parakstīja %1."
 
 #: hashhelper.cpp:79
 #, kde-format
@@ -139,12 +140,12 @@ msgstr "Hash-o-matic"
 #: main.cpp:99
 #, kde-format
 msgid "Check hashes for your files"
-msgstr "Pārbaudiet datņu jaucējkodus"
+msgstr "Pārbaudiet datņu jaucējvērtības"
 
 #: main.cpp:103
 #, kde-format
 msgid "© 2021-2024 KDE Community"
-msgstr "© 2021—2024 KDE kopiena"
+msgstr "© 2021–2024 KDE kopiena"
 
 #: main.cpp:104
 #, kde-format
@@ -161,7 +162,7 @@ msgstr "Uzturētājs"
 #: main.cpp:109
 #, kde-format
 msgid "Generate hashes for file"
-msgstr "Ģenerēt datnes jaucējkodus"
+msgstr "Ģenerēt datnes jaucējvērtības"
 
 #: main.cpp:110
 #, kde-format
@@ -191,7 +192,7 @@ msgstr "1. datne"
 #, kde-format
 msgctxt "@action:button"
 msgid "Select file"
-msgstr "Atlasiet datni"
+msgstr "Atlasīt datni"
 
 #: qml/ComparePage.qml:57
 #, kde-format
@@ -218,7 +219,7 @@ msgstr "Velciet datni te, lai to salīdzinātu"
 #, kde-format
 msgctxt "@title"
 msgid "Generate Hash"
-msgstr "Ģenerēt jaucējkodu"
+msgstr "Ģenerēt jaucējvērtību"
 
 #: qml/GeneratePage.qml:31
 #, kde-format
@@ -229,7 +230,7 @@ msgstr "Parādīt kontrolsummas"
 #, kde-format
 msgctxt "@title:group"
 msgid "Hashes"
-msgstr "Jaucējkodi"
+msgstr "Jaucējvērtības"
 
 #: qml/GeneratePage.qml:63
 #, kde-format
@@ -240,12 +241,12 @@ msgstr "MD5:"
 #: qml/GeneratePage.qml:66 qml/GeneratePage.qml:81 qml/GeneratePage.qml:96
 #, kde-format
 msgid "Copy hash"
-msgstr "Kopēt jaucējkodu"
+msgstr "Kopēt jaucējvērtību"
 
 #: qml/GeneratePage.qml:70 qml/GeneratePage.qml:85 qml/GeneratePage.qml:100
 #, kde-format
 msgid "Hash copied into the clipboard"
-msgstr "Jaucējkods ir iekopēts starpliktuvē"
+msgstr "Jaucējvērtība ir iekopēta starpliktuvē"
 
 #: qml/GeneratePage.qml:78
 #, kde-format
@@ -262,7 +263,7 @@ msgstr "SHA256:"
 #: qml/GeneratePage.qml:128
 #, kde-format
 msgid "Drag items here to share them"
-msgstr "Velciet vienumus, lai tos kopīgotu"
+msgstr "Velciet vienumus šeit, lai tos kopīgotu"
 
 #: qml/GlobalMenu.qml:14
 #, kde-format
@@ -337,7 +338,7 @@ msgstr "Pārbaudīt"
 #, kde-format
 msgctxt "@title"
 msgid "Verify Hash"
-msgstr "Pārbaudīt jaucējkodu"
+msgstr "Pārbaudīt jaucējvērtību"
 
 #: qml/VerifyPage.qml:30
 #, kde-format
@@ -387,7 +388,7 @@ msgstr "Paraksta pārbaude"
 #, kde-format
 msgctxt "@action:button"
 msgid "Select signature file"
-msgstr "Atlasiet paraksta datni"
+msgstr "Atlasīt paraksta datni"
 
 #: qml/VerifyPage.qml:169
 #, kde-format
