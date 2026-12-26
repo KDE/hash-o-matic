@@ -59,7 +59,7 @@
   <summary xml:lang="ka">თქვენი ფაილის ჰეშების შემოწმება</summary>
   <summary xml:lang="ko">파일의 해시 검사</summary>
   <summary xml:lang="lt">Tikrinti failų maišas</summary>
-  <summary xml:lang="lv">Pārbaudiet datņu jaucējkodus</summary>
+  <summary xml:lang="lv">Pārbaudiet datņu jaucējvērtības</summary>
   <summary xml:lang="nl">Hashes voor uw bestanden controleren</summary>
   <summary xml:lang="pa">ਆਪਣੀਆਂ ਫਾਇਲਾਂ ਲਈ ਹੈਸ਼ ਜਾਂਚੋ</summary>
   <summary xml:lang="pl">Sprawdzaj hasze swoich plików</summary>
@@ -113,7 +113,7 @@
     <p xml:lang="ka">თქვენს მიერ გადმოწერილი ან მიღებული ფაილის გადამოწმება, წარმოადგენს თუ არა ის ფაილს, რომელიც თქვენ გსურდათ, ერთ-ერთი გამოწვევაა. ამავე დროს, ძალიან ადვილია, შემთხვევით გადაეყაროთ ფაილს, რომელიც შეცვლილი და ჩანაცვლებულია, მავნე ვებგვერდების და ძმანი მათის გავრცელების გამო.</p>
     <p xml:lang="ko">다운로드하거나 받은 파일이 실제로 의도했던 파일이었는지를 검증하는 작업은 종종 무시되거나 시간이 너무 오래 걸립니다. 또한 악성 웹사이트나 공격을 통해서 파일이 변조될 가능성은 언제든지 있을 수 있습니다.</p>
     <p xml:lang="lt">Patikrinti, jog atsisiųstas ar gautas failas, iš tikrųjų yra tas, kurio tikėjotės, atrodytų, reikalauja pernelyg daug laiko. Tuo pačiu metu dėl didėjančio kenkimo internetinio svetainių ir veikėjų skaičiaus yra labai lengva gauti suklastotą failą.</p>
-    <p xml:lang="lv">Pārbaude, vai lejupielādētā vai citādi saņemtā datne ir tieši tā, kuru paredzējāt saņemt, reizēm var būt ļoti laikietilpīga. Tajā pašā laikā ir ļoti viegli nejauši saņemt datni, kuru kāds ir nedaudz pārveidojis, jo ir strauji palielinājies ļaunatūru saturošu tīmekļa vietņu un citu resursu skaits.</p>
+    <p xml:lang="lv">Pārbaude, vai lejupielādētā vai citādi saņemtā datne ir tieši tā, kuru paredzējāt saņemt, bieži tiek aizmirsta vai ir pārāk laikietilpīga. Tajā pašā laikā ir ļoti viegli nejauši saņemt datni, kuru kāds ir nedaudz pārveidojis, jo ir strauji palielinājies ļaunatūru saturošu tīmekļa vietņu un citu resursu skaits.</p>
     <p xml:lang="nl">Verifiëren dat een gedownload of ontvangen bestand echt diegene is die u verwachtte wordt vaak overgeslagen of neemt teveel tijd om te doen. Tegelijkertijd is het erg gemakkelijk geworden om aan bestand te komen waarmee gerommeld is, vanwege de massale toename van kwaadwillende webpagina's en andere actoren.</p>
     <p xml:lang="pl">Sprawdzanie czy plik, który pobrałeś lub otrzymałeś, jest tym, którego oczekiwałeś, jest zazwyczaj pomijane lub zbyt czasochłonne do zrobienia. W tym samym czasie, bardzo powszechnym stało się otrzymywanie plików, przy których ktoś "grzebał" ze względu na wzrost liczby szkodliwych stron w internecie i innych takich.</p>
     <p xml:lang="pt-BR">Verificar se um arquivo que você baixou ou recebeu é realmente o que você esperava costuma ser ignorado ou demorado. Ao mesmo tempo, tornou-se muito fácil obter um arquivo adulterado, devido ao aumento massivo de páginas da web maliciosas e outros agentes.</p>
@@ -150,7 +150,7 @@
     <p xml:lang="ka">ეს პროგრამა ამ პრობლემის გადასაწყვეტადაა შექმნილი. ჰაშომატიკი მოდის მარტივი &amp; სუფთა ინტერფეისით, რომელიც საშუალებას აძლევს ყველას, იქნება ეს დამწყები თუ გამოცდილი ჯგუფი, რომ შექმნას, შეადაროს და გადაამოწმოს MD5, SHA-256 და SHA-1 ჰეშები.</p>
     <p xml:lang="ko">이 도구는 이 문제를 해결합니다. Hash-o-matic은 간단한 UI를 통해서 누구나 쉽게 MD5, SHA256, SHA1 해시를 생성, 비교, 검증할 수 있습니다.</p>
     <p xml:lang="lt">Šis įrankis išsprendžia būtent šią problemą. Programa Hash-o-matic pateikiama su paprasta ir tvarkinga naudotojo sąsaja ir leidžia bet kokio amžiaus ar patirties lygio žmogui generuoti, palyginti ir tikrinti MD5, SHA-256 ir SHA-1 maišas.</p>
-    <p xml:lang="lv">Šī rīka uzdevums ir atrisināt šo problēmu. „Hash-o-matic“ piedāvā vienkāršu un skaidru grafisko saskarni, lai ikviens neatkarīgi no vecuma un pieredzes varētu izveidot, salīdzināt un pārbaudīt MD5, SHA-256 un SHA-1 jaucējkodus.</p>
+    <p xml:lang="lv">Šī rīka uzdevums ir atrisināt šo problēmu. „Hash-o-matic“ piedāvā vienkāršu un skaidru grafisko saskarni, lai ikviens neatkarīgi no vecuma un pieredzes varētu izveidot, salīdzināt un pārbaudīt MD5, SHA-256 un SHA-1 jaucējvērtības.</p>
     <p xml:lang="nl">Dit hulpmiddel is gericht op dat oplossen. Hash-o-matic komt met een eenvoudige &amp; heldere UI, waarmee iedereen, van elke leeftijd en ervaringsgroep, in staat is MD5, SHA-256 en SHA-1 hashes te generen, te vergelijken en te verifiëren.</p>
     <p xml:lang="pl">To narzędzie zostało stworzone, aby to rozwiązać.. Hash-o-matic ma prosty i czysty interfejs, umożliwiający każdemu, w dowolnym wieku i o dowolny doświadczeniu, tworzyć, porównywać i sprawdzać hasze MD5, SHA-256 oraz SHA-1.</p>
     <p xml:lang="pt-BR">Esta ferramenta visa solucionar esse problema. O Hash-o-matic possui uma interface de usuário simples e limpa, permitindo que qualquer pessoa, de qualquer idade e nível de experiência, gere, compare e verifique hashes MD5, SHA-256 e SHA-1.</p>
@@ -185,7 +185,7 @@
     <p xml:lang="ka">Hash-o-Matic-ს ფაილის შემოწმებაც შეუძლია, PGP ხელმოწერის დახმარებით.</p>
     <p xml:lang="ko">Hash-o-Matic은 PGP 서명을 통해서 파일을 검증할 수 있습니다.</p>
     <p xml:lang="lt">Hash-o-Matic taip pat palaiko failo tikrinimą PGP parašo pagalba.</p>
-    <p xml:lang="lv">„Hash-o-Matic“ atbalsta arī datņu pārbaudi ar GPG parakstu atbalstu.</p>
+    <p xml:lang="lv">„Hash-o-Matic“ atbalsta arī datņu pārbaudi ar PGP paraksta palīdzību.</p>
     <p xml:lang="nl">Hash-o-Matic ondersteunt het verifiëren van een bestand met de hulp van een PGP ondertekening.</p>
     <p xml:lang="pl">Hash-o-Matic obsługuje także sprawdzanie plików przy pomocy podpisów PGP.</p>
     <p xml:lang="pt-BR">O Hash-o-Matic também suporta a verificação de um arquivo com a ajuda de uma assinatura PGP.</p>
@@ -371,7 +371,7 @@
         <p xml:lang="ka">Hash-o-Matic-ის საწყისი ვერსია ჰეშის გენერატორის რეჟიმით, ფაილის შედარების რეჟიმით და გადამოწმების რეჟიმით.</p>
         <p xml:lang="ko">Hash-o-Matic의 첫 릴리스에는 해시 생성기 모드, 파일 비교 모드, 검증 모드가 포함되어 있습니다.</p>
         <p xml:lang="lt">Pradinė Hash-o-Matic laida, kurioje yra maišos generatoriaus veiksena, failų palyginimo veiksena bei tikrinimo veiksena.</p>
-        <p xml:lang="lv">Sākotnējā „Hash-o-Matic“ versija ietver jaucējkoda ģenerēšanas režīmu, datņu salīdzināšanas režīmu un verifikācijas režīmu.</p>
+        <p xml:lang="lv">Sākotnējā „Hash-o-Matic“ versija ietver jaucējvērtības ģenerēšanas režīmu, datņu salīdzināšanas režīmu un verifikācijas režīmu.</p>
         <p xml:lang="nl">Eerste versie van Hash-o-Matic met een hashgenerator-modus, een bestandsvergelijkingsmodus en een verificatiemodus.</p>
         <p xml:lang="pt-BR">Lançamento inicial do Hash-o-Matic contendo um modo gerador de hash, um modo de comparação de arquivos e um modo de verificação.</p>
         <p xml:lang="ru">Первый выпуск Hash-o-Matic с режимом генерации хешей, режимом сравнения файлов и режимом проверки.</p>
